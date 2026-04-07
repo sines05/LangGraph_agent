@@ -5,9 +5,7 @@
 ---
 
 ## 👤 Thông tin sinh viên
-- **Họ và tên:** (Chưa cập nhật)
 - **Mã sinh viên:** `2A202600198`
-- **Lớp:** (Chưa cập nhật)
 
 ---
 
@@ -97,4 +95,4 @@ Hệ thống đã vượt qua các kịch bản kiểm thử quan trọng (xem c
 - ✅ Xử lý thiếu thông tin và yêu cầu ngoài phạm vi.
 
 ---
-*Dự án được thực hiện trong khuôn khổ Lab 4 - Xây dựng AI Agent với LangGraph.*
+
